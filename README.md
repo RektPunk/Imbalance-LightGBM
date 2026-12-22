@@ -1,6 +1,4 @@
-<div style="text-align: center;">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=150&color=gradient&text=imlightgbm&fontColor=0047AB&section=header&reversal=false&fontSize=80">
-</div>
+# Imbalance-LightGBM
 
 LightGBM for handling label-imbalanced data with focal and weighted loss functions in binary and multiclass classification.
 Try it here:
